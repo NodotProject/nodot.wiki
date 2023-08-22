@@ -81,3 +81,7 @@ Let's say you missed an animation or you want to add more animations later.
 You should now see all your old animations and the additional animations from Mixamo.
 
 # Done!
+
+# Notes...
+
+- Some character assets such as those from synty do not work will with mixamo/godot. To work around this, export the fbx to an obj in blender and then rig and upload in mixamo. The texture files will still work but you may have to upscale the model.
