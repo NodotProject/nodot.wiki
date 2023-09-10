@@ -1,5 +1,7 @@
 # Signal Connecting
 
+https://github.com/NodotProject/nodot/assets/623463/06e65dd1-1c3e-46ef-b8c8-fca99bd1228e
+
 In Nodot, you have the concept of `local` and `global` signals.
 
 - Local signals are traditional [Godot signals](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html) that are triggered by Nodes and can be `connected` to other nodes using the Godot editor or in GDScript.
