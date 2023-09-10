@@ -9,13 +9,10 @@ Nodot includes a number of nodes to assist with creating logic to connect signal
 
 [**SignalConnector**](https://nodotproject.github.io/nodot/#/index?id=-signalconnector) Connects local or global signals to methods
 ![image](https://github.com/NodotProject/nodot/assets/623463/aa30afa6-22eb-49b5-bf62-1e52f2c823b1)
+Gotcha: The connector nodes cannot connect signals to methods on `built-in` scripts.
 
 [**LocalToGlobalSignalProxy**](https://nodotproject.github.io/nodot/#/index?id=-localtoglobalsignalproxy) proxies local signals to global signals
 ![image](https://github.com/NodotProject/nodot/assets/623463/ac4e43a1-3fd0-4984-9e61-6591a65d6f3f)
 
 
 When working with these helpers, make sure that if the signal is sending arguments, that the handling method should accept the same configuration of arguments. If it doesn't, use the `Argument Binding` setting on the `SignalConnector` to remove unwanted arguments from the signal.
-
-**Gotchas**
-
-- The connector nodes cannot connect signals to methods on `built-in` scripts.
