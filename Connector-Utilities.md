@@ -5,7 +5,7 @@ In Nodot, you have the concept of `local` and `global` signals.
 - Local signals are traditional [Godot signals](https://docs.godotengine.org/en/stable/getting_started/step_by_step/signals.html) that are triggered by Nodes and can be `connected` to other nodes using the Godot editor or in GDScript.
 - Global signals are stored and managed in the [GlobalSignal](https://github.com/NodotProject/nodot/blob/main/addons/nodot/autoload/GlobalSignal.gd) autoload script. Any node can trigger or connect to a global signal through it's [simple API](https://nodotproject.github.io/nodot/#/index?id=globalsignal).
 
-Nodot includes a number of nodes to assist with creating logic to connect signals and node methods (`functions`). There are many use cases where writing code may not be necessary and you can instead use one of the following helper Nodes.
+Nodot includes a number of nodes to assist with creating logic to connect signals and node methods ([functions](https://gdscript.com/tutorials/functions/)). There are many use cases where writing code may not be necessary and you can instead use one of the following helper Nodes.
 
 [**SignalConnector**](https://nodotproject.github.io/nodot/#/index?id=-signalconnector) Connects local or global signals to methods
 ![image](https://github.com/NodotProject/nodot/assets/623463/aa30afa6-22eb-49b5-bf62-1e52f2c823b1)
