@@ -6,7 +6,7 @@ Furthermore, the Nodot framework offers the [StateHandler](https://nodotproject.
 
 ![image](https://github.com/NodotProject/nodot/assets/623463/9fef8e68-e3d7-483b-80be-24491a130dfd)
 
-The `StateHandler` node provides several functions you can override to implement your logic:
+The `StateHandler` node provides several functions you can override to implement your logic. These will only be executed if the StateHandler is responsible for the current state:
 
 - `ready()`: Logic when the node becomes ready.
 - `physics(delta: float)`: Logic for every physics frame.
