@@ -1,6 +1,6 @@
-The Nodot framework introduces the `[StateMachine](https://nodotproject.github.io/nodot/#/index?id=-statemachine)` to manage and transition between different game states. Transitions are set up using specific functions. It's also possible to monitor state changes by connecting to a signal that notifies of transitions between old and new states.
+The Nodot framework introduces the [StateMachine](https://nodotproject.github.io/nodot/#/index?id=-statemachine) to manage and transition between different game states. Transitions are set up using specific functions. It's also possible to monitor state changes by connecting to a signal that notifies of transitions between old and new states.
 
-Furthermore, the Nodot framework offers the `[StateHandler](https://nodotproject.github.io/nodot/#/index?id=-statehandler)` node, designed to control specific states stemming from a `StateMachine`.
+Furthermore, the Nodot framework offers the [StateHandler](https://nodotproject.github.io/nodot/#/index?id=-statehandler) node, designed to control specific states stemming from a `StateMachine`.
 
 ---
 
