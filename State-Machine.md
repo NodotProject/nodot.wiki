@@ -2,45 +2,9 @@ The Nodot framework introduces the [StateMachine](https://nodotproject.github.io
 
 Furthermore, the Nodot framework offers the [StateHandler](https://nodotproject.github.io/nodot/#/index?id=-statehandler) node, designed to control specific states stemming from a `StateMachine`.
 
----
+### Basic Setup
 
-## 5. Using the StateHandler Node:
-
-The `StateHandler` node in the Nodot framework is designed to handle specific events from a `StateMachine`. It allows developers to associate specific logic with individual states and makes it easy to manage and execute code for these states.
-
-### 5.1 Basic Setup:
-
-#### 5.1.1 Enable/Disable StateHandler:
-
-By default, a `StateHandler` node is enabled. You can control its operation with the `enabled` property:
-```gdscript
-@export var enabled : bool = true
-```
-
-#### 5.1.2 Linking to a StateMachine:
-
-To make the `StateHandler` work, you need to link it to an instance of `StateMachine` using the `sm` variable:
-```gdscript
-@export var sm: StateMachine
-```
-
-### 5.2 Registering and Handling States:
-
-#### 5.2.1 Registering States:
-
-Use the `register_handled_states` function to specify which states this `StateHandler` should manage:
-```gdscript
-register_handled_states(["State1", "State2"])
-```
-
-#### 5.2.2 Checking Handled States:
-
-To verify if a particular state is managed by this `StateHandler`, use the `handles_state` function:
-```gdscript
-var is_handled = handles_state("State1")
-```
-
-### 5.3 Implementing Logic:
+![image](https://github.com/NodotProject/nodot/assets/623463/9fef8e68-e3d7-483b-80be-24491a130dfd)
 
 The `StateHandler` node provides several functions you can override to implement your logic:
 
@@ -57,13 +21,29 @@ func state_updated(old_state: int, new_state: int) -> void:
         # Do something for State1
 ```
 
-### 5.4 Additional Configurations:
+- For each statehandler, right click and Extend Script.
+- In the new script, create a `func ready()` function
 
-- `ignore_handled_states`: If set to `true`, the `StateHandler` will ignore the states it is set to handle. By default, this is `false`.
+### Registering and Handling States:
 
----
+Inside the new statehandler scripts ready function, use `register_handled_states` function to specify which states this `StateHandler` should manage:
+```gdscript
+register_handled_states(["walk", "jump"])
+```
 
-With the `StateHandler` node, developers can modularly design logic for individual states, making game state management organized and efficient. Combined with the `StateMachine`, it provides a comprehensive solution to state handling in the Nodot framework.
+### Allowing transitions
+
+Inside the new statehandler scripts ready function, use the StateMachines `add_valid_transition` function to add allowed transition states.
+
+```gdscript
+sm.add_valid_transition("idle", ["walk", "jump"])
+sm.add_valid_transition("jump", ["land"])
+sm.add_valid_transition("land", ["idle"])
+```
+
+### Additional Configurations:
+
+- `ignore_handled_states`: If set to `true`, the `StateHandler` will execute for all states. By default, this is `false`.
 
 # Use Case
 
